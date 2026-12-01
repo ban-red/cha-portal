@@ -2,7 +2,7 @@
 # The NVIDIA driver (EGL, GL, Vulkan, GBM) comes from CDI at run time.
 # Pinned by digest (Dependabot bumps it, see .github/dependabot.yml); a change
 # here changes images/base/Dockerfile, so the published inputs hash follows.
-FROM ubuntu:26.04@sha256:f144425ff09be612d6d9ad965196e9cdc23dae1f42110a8a11a3e9a8198759f7
+FROM ubuntu:26.04@sha256:d66b366dac61b575bee2aef07e9c26e8070096fbe84a3d4d3eb0da069b5d76db
 ENV DEBIAN_FRONTEND=noninteractive
 # Every apt RUN in images/ mounts apt's package and list caches instead of
 # writing them into a layer, so no apt lists end up in an image and a rebuild
