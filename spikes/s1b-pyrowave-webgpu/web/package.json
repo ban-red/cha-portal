@@ -14,7 +14,7 @@
   },
   "devDependencies": {
     "@webgpu/types": "*",
-    "typescript": "^7.0.2",
-    "vite": "^8.3.2"
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
   }
 }
